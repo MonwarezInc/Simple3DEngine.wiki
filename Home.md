@@ -1,7 +1,7 @@
 # Welcome to the Simple3DEngine wiki!
 ## To Do List:
-1. Implement a basic UI with the engine
-2. Move all setNode* from CEngine to a CEntity object
-3. When creating a window , return an window handler object to it instead of a number
-4. Implement spot light 
-5. Implement deferred shading for lighting
+* Implement a basic UI with the engine.
+* Move all setNode* from CEngine to a CEntity. **[WIP]**
+* When creating a window , return an window handler object to it instead of a number.
+* Implement spot light. 
+* Implement deferred shading for lighting.
